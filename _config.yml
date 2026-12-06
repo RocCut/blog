@@ -1,6 +1,8 @@
 title: Blog de RocCut
 description: Blog personal
 theme: minima
+url: "https://roccut.github.io"
+baseurl: "/blog"
 
 header_pages:
   - search.md
