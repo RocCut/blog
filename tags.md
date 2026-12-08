@@ -5,7 +5,7 @@ permalink: /tags/
 ---
 
 <div class="tags-page">
-  <p class="tags-intro">Explora las entradas y lecturas organizados por etiqueta:</p>
+  <p class="tags-intro">Explora las entradas y lecturas organizadas por etiqueta:</p>
 
   <!-- Índice rápido de etiquetas al inicio -->
   <div class="tags-nav">
