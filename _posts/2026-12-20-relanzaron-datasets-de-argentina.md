@@ -18,4 +18,4 @@ Cuando finalmente pude pedirle a Python que me traiga un gráfico, noté algo. M
 
 La respuesta fue tomando forma después de observar lo que me apareció en las filas crudas de febrero, marzo y abril de 2019. No había desaparecido ningún colectivo, lo que ocurrió fue que las filas se duplicaron en la tabla. En marzo, las empresas sí estaban cargadas, pero la columna linea estaba completamente vacía.
 
-Me quedo con esta reflexión al final de este experimento. Auditar los datos antes de graficar o desconfiar de un gráfico muy llamativo puede salvarnos de publicar una noticia falsa o una conclusión equivocada.
+Me quedo con esta reflexión al final de este experimento. Auditar los datos antes de graficar o desconfiar de un gráfico muy llamativo puede salvarnos de publicar una noticia falsa o llegar a una conclusión equivocada.
