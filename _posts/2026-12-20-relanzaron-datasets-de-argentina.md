@@ -12,3 +12,9 @@ Tomé el dataset `lineas_nacional.csv` (el registro histórico de líneas de col
 ```python
 pd.read_csv(url, sep=";", encoding="utf-8-sig")
 ```
+Cuando logré finalmente pedirle a Python que me traiga un gráfico, noté algo. Me mostraba un bache, y la pregunta natural era: ¿qué pasó en el primer cuatrimestre de 2019 que desaparecieron ~50 líneas?
+
+La respuesta fue tomando forma después de observar lo que me apareció en las filas crudas de febrero, marzo y abril de 2019. No había desaparecido ningún colectivo, lo que ocurrió fue que las filas se duplicaron en la tabla. En marzo, las empresas sí estaban cargadas, pero la columna linea estaba completamente vacía.
+
+Me quedo con esta reflexión al final de este experimento. Auditar los datos antes de graficar o desconfiar de un gráfico muy llamativo puede salvarnos de publicar una noticia falsa o una conclusión equivocada.
+
