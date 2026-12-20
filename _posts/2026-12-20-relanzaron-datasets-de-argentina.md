@@ -14,7 +14,7 @@ pd.read_csv(url, sep=";", encoding="utf-8-sig")
 ```
 Cuando finalmente pude pedirle a Python que me traiga un gráfico, noté algo. Me mostraba un bache, y la pregunta natural era: ¿qué pasó en el primer cuatrimestre de 2019 que desaparecieron aproximadamente 50 líneas?
 
-![Cantidad de líneas únicas registradas por mes (2016–2019)](/assets/img/lineas-2016-2019.png)
+![Cantidad de líneas únicas registradas por mes (2016–2019)]({{ '/assets/img/lineas-2016-2019.png' | relative_url }})
 
 La respuesta fue tomando forma después de observar lo que me apareció en las filas crudas de febrero, marzo y abril de 2019. No había desaparecido ningún colectivo, lo que ocurrió fue que las filas se duplicaron en la tabla. En marzo, las empresas sí estaban cargadas, pero la columna linea estaba completamente vacía.
 
